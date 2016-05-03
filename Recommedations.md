@@ -1,0 +1,2 @@
+# For the awesome people that looked at my source code!
+This is page is designed for you to leave recommendations on how to make my OS better and faster. Meany of the recommendations here will get included in the the source code of the OS if it is logical and practical to put in.
